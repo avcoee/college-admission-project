@@ -1,0 +1,177 @@
+body{
+    font-family: 'Poppins', sans-serif;
+    background: #f1f5f9;
+    margin: 0;
+    padding: 0;
+}
+
+/* Header */
+
+.main-header{
+    background: linear-gradient(135deg,#111827,#1e3a8a);
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.main-header h1{
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.main-header p{
+    font-size: 18px;
+    opacity: 0.9;
+}
+
+/* Navbar */
+
+.navbar{
+    background: #0f172a !important;
+    padding: 12px;
+}
+
+.navbar-brand{
+    color: #38bdf8 !important;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.navbar-nav .nav-link{
+    color: white !important;
+    margin-left: 15px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.navbar-nav .nav-link:hover{
+    color: #38bdf8 !important;
+}
+
+/* Hero Section */
+
+.hero{
+    height: 500px;
+    background:
+    linear-gradient(rgba(15,23,42,0.7),
+    rgba(15,23,42,0.7)),
+    url("https://images.unsplash.com/photo-1523050854058-8df90110c9f1");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+    color: white;
+}
+
+.hero-content{
+    max-width: 700px;
+    padding: 40px;
+    border-radius: 15px;
+    backdrop-filter: blur(5px);
+    background: rgba(255,255,255,0.08);
+}
+
+.hero-content h1{
+    font-size: 55px;
+    margin-bottom: 20px;
+}
+
+.hero-content p{
+    font-size: 20px;
+    margin-bottom: 25px;
+}
+
+/* Button */
+
+.btn-custom{
+    background: #38bdf8;
+    color: white;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.btn-custom:hover{
+    background: #0ea5e9;
+    transform: scale(1.05);
+}
+
+/* Cards */
+
+.card{
+    border: none;
+    border-radius: 18px;
+    overflow: hidden;
+    transition: 0.4s;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+}
+
+.card:hover{
+    transform: translateY(-10px);
+}
+
+.card-body{
+    padding: 30px;
+}
+
+.card h3{
+    color: #0f172a;
+    margin-bottom: 15px;
+}
+
+.card p{
+    color: #475569;
+}
+
+/* Section */
+
+.section-title{
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.section-title h2{
+    font-size: 40px;
+    color: #0f172a;
+}
+
+/* Footer */
+
+footer{
+    background: #020617;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 60px;
+}
+
+footer p{
+    margin: 0;
+    font-size: 16px;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+    .hero-content h1{
+        font-size: 38px;
+    }
+
+    .hero-content p{
+        font-size: 16px;
+    }
+
+    .main-header h1{
+        font-size: 28px;
+    }
+
+}
